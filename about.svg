@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="About Bardia Ramez: full-stack developer and robotics, Istanbul. Stack: TypeScript, JavaScript, Python, Java, Rust, Vue, Nuxt, Tailwind, Node, Django, FastAPI, Supabase, Vercel, Redis, MongoDB, Arduino, RPi Pico, Jetson Nano." font-family="Consolas,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="14">
+<style>
+.k{fill:#fff;font-weight:bold}.v{fill:#c9d1d9}.d{fill:#6e7681}
+.l{animation:i .4s both}@keyframes i{from{opacity:0}}
+.c{animation:b 1s step-end infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.c{animation:none}}
+</style>
+<rect width="960" height="280" rx="12" fill="#000" stroke="#30363d"/>
+<circle cx="22" cy="20" r="5" fill="#6e7681"/><circle cx="40" cy="20" r="5" fill="#484f58"/><circle cx="58" cy="20" r="5" fill="#30363d"/>
+<text x="480" y="24" text-anchor="middle" class="d" font-size="12">xouyi@github: ~</text>
+<g class="l" style="animation-delay:0.00s"><text x="32" y="62" class="v"><tspan class="d">$</tspan> cat about.txt</text></g>
+<g class="l" style="animation-delay:0.12s"><text x="32" y="102" class="k">profile</text><line x1="100" x2="460" y1="98" y2="98" stroke="#30363d"/></g>
+<g class="l" style="animation-delay:0.24s"><text x="32" y="132" class="d">name</text><text x="124" y="132" class="v">Bardia Ramez</text></g>
+<g class="l" style="animation-delay:0.36s"><text x="32" y="156" class="d">role</text><text x="124" y="156" class="v">Full-Stack Developer &amp; Robotics</text></g>
+<g class="l" style="animation-delay:0.48s"><text x="32" y="180" class="d">host</text><text x="124" y="180" class="v">Istanbul, Turkey</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="32" y="204" class="d">editor</text><text x="124" y="204" class="v">Zed</text></g>
+<g class="l" style="animation-delay:0.72s"><text x="32" y="228" class="d">interests</text><text x="124" y="228" class="v">FRC Robotics, Computer Vision, ML</text></g>
+<g class="l" style="animation-delay:0.84s"><text x="500" y="102" class="k">stack</text><line x1="552" x2="928" y1="98" y2="98" stroke="#30363d"/></g>
+<g class="l" style="animation-delay:0.96s"><text x="500" y="132" class="d">languages</text><text x="592" y="132" class="v">TypeScript, JavaScript, Python, Java, Rust</text></g>
+<g class="l" style="animation-delay:1.08s"><text x="500" y="156" class="d">web</text><text x="592" y="156" class="v">Vue, Nuxt, Tailwind, Node, Django, FastAPI</text></g>
+<g class="l" style="animation-delay:1.20s"><text x="500" y="180" class="d">cloud</text><text x="592" y="180" class="v">Supabase, Vercel, Redis, MongoDB</text></g>
+<g class="l" style="animation-delay:1.32s"><text x="500" y="204" class="d">hardware</text><text x="592" y="204" class="v">Arduino, RPi Pico, Jetson Nano</text></g>
+<g class="l" style="animation-delay:1.44s"><text x="500" y="228" class="d">os</text><text x="592" y="228" class="v">Arch Linux btw</text></g>
+<text x="32" y="258" class="d">$ <tspan class="c" fill="#fff">█</tspan></text>
+</svg>
